@@ -1,0 +1,26 @@
+E:\MY PROJECT\C ###########\MyPhoneBook\bin\Debug\MyPhoneBook.exe.config
+E:\MY PROJECT\C ###########\MyPhoneBook\bin\Debug\MyPhoneBook.exe
+E:\MY PROJECT\C ###########\MyPhoneBook\bin\Debug\MyPhoneBook.pdb
+E:\MY PROJECT\C ###########\MyPhoneBook\obj\Debug\MyPhoneBook.csprojAssemblyReference.cache
+E:\MY PROJECT\C ###########\MyPhoneBook\obj\Debug\MyPhoneBook.Form1.resources
+E:\MY PROJECT\C ###########\MyPhoneBook\obj\Debug\MyPhoneBook.Properties.Resources.resources
+E:\MY PROJECT\C ###########\MyPhoneBook\obj\Debug\MyPhoneBook.csproj.GenerateResource.cache
+E:\MY PROJECT\C ###########\MyPhoneBook\obj\Debug\MyPhoneBook.exe
+E:\MY PROJECT\C ###########\MyPhoneBook\obj\Debug\MyPhoneBook.pdb
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\MyPhoneBook.exe.config
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\obj\Debug\MyPhoneBook.exe
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\obj\Debug\MyPhoneBook.pdb
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\MyPhoneBook.exe
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\MyPhoneBook.pdb
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\mscorlib.dll
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\System.Net.Http.dll
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\System.Net.Http.xml
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\normidna.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\normnfc.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\normnfd.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\normnfkc.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\bin\Debug\normnfkd.nlp
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\obj\Debug\MyPhoneBook.csprojResolveAssemblyReference.cache
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\obj\Debug\MyPhoneBook.Form1.resources
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\obj\Debug\MyPhoneBook.Properties.Resources.resources
+E:\1-UNIVERSITY\Kooshyar\Lesson\برنامه نویسی پیشرفته ۲\students\1400-2\پیامی فرد\MyPhoneBook\obj\Debug\MyPhoneBook.csproj.GenerateResource.Cache
